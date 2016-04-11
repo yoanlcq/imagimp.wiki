@@ -1,1 +1,1 @@
-foo
+Bienvenue sur ce (gros) Wiki.
