@@ -10,8 +10,8 @@ Il y a quelques problèmes qui se posent :
 - Qu'est-ce qui se passe si je suis sous Windows ou OS X ? (Indice : Ca ne marche pas.)
 - Qu'est-ce qui se passe si je suis sous Linux, mais 32-bits ? (Indice : non plus.)
   
-Normalement ces problèmes ont déjà été résolus dans mon dépôt. Si vous ne voulez pas vous casser la tête, vous pouvez juste le télécharger dans son intégrité et supprimer les fichiers qui sont dans `src/` sauf ceux de `src/glimagimp` afin d'écrire les vôtres.
-**_Je ne veux pas d'embrouilles avec leur détecteur de plagiat._**
+Normalement ces problèmes ont déjà été résolus dans mon dépôt. Si vous ne voulez pas vous casser la tête, vous pouvez juste le télécharger dans son intégrité et supprimer les fichiers qui sont dans `src/` (sauf ceux de `src/glimagimp`) afin d'écrire les vôtres.  
+_C'est du sens commun, mais je ne veux pas d'embrouilles avec leur détecteur de plagiat._
 
 Cependant, tout ça mérite des explications que je tente d'exposer sur cette page.  
 
