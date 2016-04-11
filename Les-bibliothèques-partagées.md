@@ -56,7 +56,7 @@ Si votre bibliothèque partagée est dans votre dossier `lib`, alors vous allez 
 ```bash
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:lib/
 ```
-`export` est un built-in de votre shell pour étendre la modification de votre variable à une variable d'environnement. Cette modification n'est active que pour le terminal où vous l'avez commise.
+`export` est un built-in de votre shell pour étendre la modification de votre variable à une variable d'environnement. Cette modification n'est active que pour le terminal où vous l'avez commise.  
 Les deux points `:` indiquent la **concaténation de chemins**. C'est comme une addition de chemins.
 
 Normalement, vous n'aurez pas de problèmes à exécuter `./bin/votre_executable`.
