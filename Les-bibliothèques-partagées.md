@@ -19,8 +19,8 @@ Comme ça vous saurez faire vos propres Makefiles tout propres et brilliants ! ;
 ## Les bibliothèques partagées (Shared Objects, Dynamically Loaded Libraries)
 #### C'est quoi ?
 C'est presque comme un fichier `.o`, dans le sens où il contient du code **binaire** compilé pour **votre architecture et OS**. La différence, c'est que ce fichier là est conçu pour être chargé **à l'exécution** par les programmes qui en ont besoin.  
-Les Unix-like les appellent "Shared Objects" (so) et Windows les appelle "Dynamically Loaded Libraries" (DLL).
-Vu qu'ils aiment bien être différents chez Mac, il tentent de cacher ça dans des "Frameworks", ce qui est, d'un point de vue complètement neutre : nul, moche et tordu. Passons !
+Les Unix-like les appellent "Shared Objects" (so) et Windows les appelle "Dynamically Loaded Libraries" (DLL).  
+Vu qu'ils aiment bien être différents chez Mac, il tentent de cacher ça dans des "Frameworks", ce qui est, d'un point de vue complètement neutre : nul, moche et tordu.
 
 #### Ca sert à quoi ?
 Généralement, vos utilisateurs ont leurs propres versions des bibliothèques partagées dont votre programme a besoin. Votre programme ne doit pas **embarquer** tout ce code avec lui. A la place, il en **dépend**.  
