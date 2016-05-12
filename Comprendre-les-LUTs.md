@@ -26,8 +26,8 @@ pour chaque LUT dans la liste
         pixel.B = LUT.B[pixel.B];
 ```
 
-[Ce PDF](http://www.xcitex.com/Resource%20Center/ProAnalyst/Application%20Notes/App%20Note%20151%20-%20Image%20Processing%20Brightness,%20Contrast,%20Gamma%20and%20Exponential.pdf) (voir après le milieu de la page 4) est une excellente ressource pour voir comment doivent se comporter les LUTs de luminosité, de contraste, et d'inversion.
-Vous savez maintenant créer les LUTs exigées par l'énoncé. Mais il reste le sépia !
+[Ce PDF](http://www.xcitex.com/Resource%20Center/ProAnalyst/Application%20Notes/App%20Note%20151%20-%20Image%20Processing%20Brightness,%20Contrast,%20Gamma%20and%20Exponential.pdf) (voir après le milieu de la page 4) est une excellente ressource pour voir comment doivent se comporter les LUTs de luminosité, de contraste, et d'inversion.  
+Vous savez maintenant créer les LUTs exigées par l'énoncé. Mais il reste le sépia !  
 [Ce fichier](https://github.com/srhartono/Globulator/blob/master/ImageJ/luts/sepia.lut) représente une LUT (RVB) Sépia. On peut s'en servir comme base pour implémenter nos LUTs, qui pourraient faire varier le Sépia avec divers paramètres.
 
 [La documentation de GIMP au sujet du blending](https://docs.gimp.org/en/gimp-concepts-layer-modes.html) est intéressante pour les modes de fusion de calque.
